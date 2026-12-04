@@ -1,0 +1,217 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/literata/wght.css";
+@import "@fontsource-variable/literata/wght-italic.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: 'Literata Variable', Georgia, 'Times New Roman', serif;
+    --font-serif: 'Literata Variable', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+    --color-gilt: var(--gilt);
+    --color-gilt-foreground: var(--gilt-foreground);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/*
+ * Web Libris palette.
+ * Paper: a faintly green-grey white, so cards read as sheets laid on a desk.
+ * Binding: bottle-green book cloth, the one brand colour.
+ * Gilt: gold foil, kept for reading streaks and progress only.
+ */
+:root {
+    --background: oklch(0.982 0.005 160);
+    --foreground: oklch(0.255 0.022 170);
+    --card: oklch(0.996 0.002 160);
+    --card-foreground: oklch(0.255 0.022 170);
+    --popover: oklch(0.996 0.002 160);
+    --popover-foreground: oklch(0.255 0.022 170);
+    --primary: oklch(0.42 0.085 165);
+    --primary-foreground: oklch(0.985 0.005 160);
+    --secondary: oklch(0.955 0.009 160);
+    --secondary-foreground: oklch(0.3 0.03 168);
+    --muted: oklch(0.957 0.008 160);
+    --muted-foreground: oklch(0.5 0.02 165);
+    --accent: oklch(0.94 0.02 160);
+    --accent-foreground: oklch(0.32 0.07 165);
+    --destructive: oklch(0.55 0.21 27);
+    --border: oklch(0.905 0.01 160);
+    --input: oklch(0.88 0.012 160);
+    --ring: oklch(0.55 0.09 165);
+    --gilt: oklch(0.78 0.135 85);
+    --gilt-foreground: oklch(0.38 0.08 75);
+    --chart-1: oklch(0.42 0.085 165);
+    --chart-2: oklch(0.55 0.08 165);
+    --chart-3: oklch(0.68 0.07 160);
+    --chart-4: oklch(0.78 0.135 85);
+    --chart-5: oklch(0.3 0.04 170);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.966 0.008 160);
+    --sidebar-foreground: oklch(0.255 0.022 170);
+    --sidebar-primary: oklch(0.42 0.085 165);
+    --sidebar-primary-foreground: oklch(0.985 0.005 160);
+    --sidebar-accent: oklch(0.93 0.016 160);
+    --sidebar-accent-foreground: oklch(0.3 0.07 165);
+    --sidebar-border: oklch(0.9 0.01 160);
+    --sidebar-ring: oklch(0.55 0.09 165);
+}
+
+.dark {
+    --background: oklch(0.19 0.012 170);
+    --foreground: oklch(0.95 0.008 160);
+    --card: oklch(0.228 0.014 170);
+    --card-foreground: oklch(0.95 0.008 160);
+    --popover: oklch(0.245 0.015 170);
+    --popover-foreground: oklch(0.95 0.008 160);
+    --primary: oklch(0.8 0.1 165);
+    --primary-foreground: oklch(0.2 0.03 170);
+    --secondary: oklch(0.275 0.016 170);
+    --secondary-foreground: oklch(0.95 0.008 160);
+    --muted: oklch(0.265 0.015 170);
+    --muted-foreground: oklch(0.72 0.016 165);
+    --accent: oklch(0.3 0.03 168);
+    --accent-foreground: oklch(0.93 0.03 160);
+    --destructive: oklch(0.7 0.19 22);
+    --border: oklch(0.95 0.02 160 / 11%);
+    --input: oklch(0.95 0.02 160 / 16%);
+    --ring: oklch(0.65 0.09 165);
+    --gilt: oklch(0.82 0.135 85);
+    --gilt-foreground: oklch(0.3 0.06 78);
+    --chart-1: oklch(0.8 0.1 165);
+    --chart-2: oklch(0.65 0.08 165);
+    --chart-3: oklch(0.5 0.07 160);
+    --chart-4: oklch(0.82 0.135 85);
+    --chart-5: oklch(0.9 0.03 160);
+    --sidebar: oklch(0.165 0.012 170);
+    --sidebar-foreground: oklch(0.95 0.008 160);
+    --sidebar-primary: oklch(0.8 0.1 165);
+    --sidebar-primary-foreground: oklch(0.2 0.03 170);
+    --sidebar-accent: oklch(0.265 0.025 168);
+    --sidebar-accent-foreground: oklch(0.95 0.02 160);
+    --sidebar-border: oklch(0.95 0.02 160 / 9%);
+    --sidebar-ring: oklch(0.65 0.09 165);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans antialiased;
+    color-scheme: light;
+    scrollbar-color: color-mix(in oklch, var(--foreground) 25%, transparent) transparent;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  /* Page-level headings are set in the reading face; UI titles stay in the sans. */
+  h1, h2 {
+    font-family: var(--font-heading);
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--gilt) 45%, transparent);
+  }
+}
+
+@layer utilities {
+  /* A hardcover: a pressed hinge groove near the spine, and a soft contact shadow. */
+  .cover-hinge {
+    position: relative;
+    isolation: isolate;
+  }
+  .cover-hinge::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    border-radius: inherit;
+    background: linear-gradient(
+      90deg,
+      transparent 0,
+      rgb(0 0 0 / 0.24) 2.6%,
+      rgb(255 255 255 / 0.2) 3.8%,
+      transparent 7.5%
+    );
+    box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.1);
+  }
+  .book-shadow {
+    box-shadow:
+      0 1px 2px rgb(20 40 30 / 0.2),
+      0 8px 16px -8px rgb(20 40 30 / 0.4);
+  }
+  /* Tinted avatar: the hue comes from --tone, set per person. */
+  .avatar-tone {
+    background: oklch(0.92 0.045 var(--tone));
+    color: oklch(0.34 0.075 var(--tone));
+  }
+  .dark .avatar-tone {
+    background: oklch(0.34 0.055 var(--tone));
+    color: oklch(0.92 0.06 var(--tone));
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
